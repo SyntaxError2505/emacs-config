@@ -46,15 +46,15 @@
 (use-package company
   :ensure t
   :config
-  (global-company-mode 1)
-  (global-eldoc-mode 1))
+  (global-company-mode 1))
 
 (use-package eldoc-box
   :ensure t
   :config
+  (global-eldoc-mode 1)
   (add-hook 'after-change-major-mode-hook
 			(lambda ()
-			  (eldoc-box-hover-mode 1))))
+			  (eldoc-box-mouse-mode 1))))
 
 ;; Languages
 (use-package go-mode

@@ -64,10 +64,6 @@
 (global-display-line-numbers-mode 1)
 (setq global-display-line-numbers 'relative)
 (setq-default tab-width 4)
-;; Show whitespaces and newlines
-(global-whitespace-mode 1)
-(setq whitespace-display-mappings
-      '((newline-mark ?\n [?\u21B5 ?\n] [?\n])))
 ;; Diagnostics
 (setq flymake-show-diagnostics-at-end-of-line t)
 

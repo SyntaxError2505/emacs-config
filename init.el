@@ -42,14 +42,6 @@
   :config
   (global-corfu-mode 1))
 
-(use-package eldoc-box
-  :ensure t
-  :config
-  (global-eldoc-mode 1)
-  (add-hook 'after-change-major-mode-hook
-			(lambda ()
-			  (eldoc-box-mouse-mode 1))))
-
 ;; Languages
 (use-package go-mode
   :ensure t)

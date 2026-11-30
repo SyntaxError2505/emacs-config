@@ -7,12 +7,6 @@
 (use-package tetris-60
   :ensure t)
 
-(use-package diff-hl
-  :ensure t
-  :config
-  (global-diff-hl-mode 1)
-  (diff-hl-flydiff-mode 1))
-
 ;; Catppuccin
 (use-package catppuccin-theme
   :ensure t

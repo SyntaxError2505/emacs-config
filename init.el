@@ -43,10 +43,10 @@
   (vertico-mode 1))
 
 ;; lsp
-(use-package company
+(use-package corfu
   :ensure t
   :config
-  (global-company-mode 1))
+  (global-corfu-mode 1))
 
 (use-package eldoc-box
   :ensure t

@@ -54,7 +54,7 @@
   :ensure t)
 
 ;; Fonts
-(set-face-attribute 'default nil :font "DepartureMono Nerd Font" :height 110)
+(set-face-attribute 'default nil :font "FiraCode Nerd Font Mono" :height 110)
 
 ;; Modes and Settings
 (tool-bar-mode -1)

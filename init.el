@@ -44,6 +44,7 @@
 (use-package corfu
   :ensure t
   :config
+  (setq corfu-auto t)
   (global-corfu-mode 1))
 
 ;; Languages

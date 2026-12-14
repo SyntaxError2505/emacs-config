@@ -65,9 +65,6 @@
 (setq frame-resize-pixelwise t)
 (setq inhibit-startup-screen t)
 (setq make-backup-files nil)
-;, line numbers
-(global-display-line-numbers-mode 1)
-(setq global-display-line-numbers 'relative)
 (setq-default tab-width 4)
 ;; Diagnostics
 (setq flymake-show-diagnostics-at-end-of-line t)

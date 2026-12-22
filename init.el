@@ -58,6 +58,7 @@
 (set-face-attribute 'default nil :font "FiraCode Nerd Font Mono" :height 110)
 
 ;; Modes and Settings
+(pixel-scroll-precision-mode t)
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
 (menu-bar-mode -1)

@@ -11,18 +11,27 @@
 (use-package catppuccin-theme
   :ensure t
   :config
-  (setq catppuccin-flavor 'mocha))
+  (setq catppuccin-flavor 'mocha)
   (load-theme 'catppuccin t))
 
-;; Doom Modeline
+;; Nerd Icons
+(use-package nerd-icons
+  :ensure t)
 
+;; Doom Modeline
+(use-package doom-modeline
+  :ensure t
+  :init (doom-modeline-mode 1))
 
 ;; Evil mode
 (use-package evil
   :ensure t
   :config
   (require 'evil)
-  (evil-mode 1))
+  (evil-mode 1)
+  (setq scroll-margin 8
+		;; idk how this works. It's recommended to set a large value to get a small scroll step of one line
+		scroll-conservatively 101))
 
 ;; Org mode
 (use-package org
@@ -74,7 +83,6 @@
 
 (define-key evil-normal-state-map
   (kbd "SPC v") #'vterm)
-
 
 (custom-set-variables
  ;; custom-set-variables was added by Custom.

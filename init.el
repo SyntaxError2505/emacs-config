@@ -12,12 +12,10 @@
   :ensure t
   :config
   (setq catppuccin-flavor 'mocha))
+  (load-theme 'catppuccin t))
 
-;; For when I am feeling funny
-(use-package gruvbox-theme
-  :ensure t
-  :config
-  (load-theme 'gruvbox-dark-medium t))
+;; Doom Modeline
+
 
 ;; Evil mode
 (use-package evil
